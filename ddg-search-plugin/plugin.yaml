@@ -1,0 +1,7 @@
+name: ddg-search-plugin
+version: 1.0.0
+description: Core web searching tool leveraging Playwright browser automation on DuckDuckGo.
+author: Robert Buccigrossi
+
+provides_tool:
+  - ddg_web_search

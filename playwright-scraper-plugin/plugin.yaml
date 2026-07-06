@@ -1,0 +1,7 @@
+name: playwright-scraper-plugin
+version: 1.0.0
+description: Extracts full visible main text from any given URL using a headless browser.
+author: Robert Buccigrossi
+
+provides_tools:
+  - fetch_web_page_content
